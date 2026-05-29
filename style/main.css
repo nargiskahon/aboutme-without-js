@@ -1,0 +1,48 @@
+.about {
+    width: 100%;
+    background: #0e1c25;
+    padding: 80px 20px;
+}
+
+.about-work {
+    display: flex;
+    flex-direction: column;
+}
+
+.about-work__title {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #fff;
+    font-size: 35px;
+    font-weight: 500;
+}
+
+.about-work__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.about-work__left,
+.about-work__right {
+    width: 50%;
+}
+
+.about-work__photo {
+    width: 400px;
+    height: 500px;
+    display: block;
+}
+
+.about-right__title {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.about-right__text {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #ddd;
+}
